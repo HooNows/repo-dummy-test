@@ -1,0 +1,11 @@
+{
+		"base": "develop",
+		"max_attempts": 7,
+		"timeout": "20m",
+		"claude_model": "claude-sonnet-4-5",
+		"claude_effort": "high",
+		"codex_reasoning": "low",
+		"cleanup": false,
+		"parallel": 8,
+		"fail_fast": true
+	}
